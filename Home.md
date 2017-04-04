@@ -49,7 +49,20 @@ This enables us to add additional content (such as examples) to the documentatio
 
 The script that does this is https://github.com/opentx/lua-reference-guide/blob/master/tools/generate-api-docs.py. 
 
-TODO: how to run
+There are two sources from which the pages can be generated:
+ * local repository
+ * remote official OpenTX repository (preffered)
+
+First option can be used for testing before the changes are actually pushed to the OpenTX repository. The tool is run with the list of all files that contain Lua docs (all files from the `radio/src/lua/` that begin with `api_`):
+```
+./tools/generate-api-docs.py ../opentx/radio/src/lua/api_*
+```
+
+To use second option just run the tool without any parameters. It will fetch the latest files from the github:
+```
+./tools/generate-api-docs.py 
+```
+
 
 
 ## Manually generated content
