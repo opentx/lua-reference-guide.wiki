@@ -63,6 +63,30 @@ To use second option just run the tool without any parameters. It will fetch the
 ./tools/generate-api-docs.py 
 ```
 
+### Testing the book locally
+
+Go into the root directory of this repository and issue command:
+```
+gitbook serve
+```
+
+Then open the URL that is returned (after a while) in the browser.
+
+
+#### Prerequisites for Ubuntu 16.04
+
+A working installation of gitbook toolchain (for details see https://toolchain.gitbook.com/setup.html). Install following packages:
+
+```
+sudo apt-get install nodejs npm nodejs-legacy
+```
+
+Then install gitbook toolchain:
+
+```
+sudo npm install gitbook-cli -g
+```
+
 
 
 ## Manually generated content
@@ -73,7 +97,7 @@ The rest of the pages are manually generated in a text editor or by some other m
  * clone/pull this git repository 
  * make changes
  * update auto-generated pages (if necessary)
- * generate gitbook locally and verify that the changes are good (TODO how to do this)
+ * generate gitbook locally and verify that the changes are good
  * commit to local git repository
  * push the new commit to this repository or make a pull request
 
